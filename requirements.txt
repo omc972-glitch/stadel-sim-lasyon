@@ -1,0 +1,6 @@
+numpy>=1.26
+pillow>=10.0
+PySide6-Essentials>=6.7
+# Optional offline atomic table rebuild:
+# xraylib==4.3.0
+# Optional extra chemical format conversion: Open Babel CLI (`obabel`) on PATH
